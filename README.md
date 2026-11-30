@@ -84,3 +84,50 @@ Actualmente, el proyecto se encuentra en la fase inicial de levantamiento de req
 Bedoya Toro, P. A. (2026). *Proyecto integrador y Saber 1: Modelado y normalización de datos relacionales*. Institución Universitaria Antonio José Camacho.
 
 Bedoya Toro, P. A. (2026). *Plataforma de gestión y trazabilidad para la cadena láctea*. Institución Universitaria Antonio José Camacho.
+
+
+
+---
+
+## Documentación del proyecto
+
+### Actividad TID-A1 – Levantamiento de requerimientos y modelado preliminar
+
+**Periodo:** 28 de noviembre al 4 de diciembre de 2026.  
+**Fecha de entrega sugerida:** 4 de diciembre de 2026.  
+**Estado:** Documentación preliminar elaborada.
+
+| Documento | Descripción |
+|---|---|
+| [Documento de requerimientos](documentacion/requerimientos.md) | Contexto empresarial, actores, necesidades, requerimientos, entidades y atributos. |
+| [Reglas de negocio y cardinalidades](documentacion/reglas-de-negocio.md) | Relaciones, restricciones de integridad y reglas de negocio. |
+| [Modelo entidad-relación](modelado/modelo-entidad-relacion.md) | Representación gráfica del modelo preliminar mediante Mermaid. |
+| [Bitácora de trabajo](bitacora.md) | Registro de actividades, decisiones, dificultades y avances del proyecto. |
+
+### Estructura del repositorio
+
+```text
+Lacteos_Del_Valle/
+├── README.md
+├── bitacora.md
+├── documentacion/
+│   ├── requerimientos.md
+│   └── reglas-de-negocio.md
+└── modelado/
+    └── modelo-entidad-relacion.md
+```
+
+### Resultados de la actividad TID-A1
+
+- Contextualización de la problemática empresarial.
+- Identificación de actores y necesidades.
+- Definición de requerimientos funcionales y no funcionales.
+- Identificación de 18 entidades y sus atributos.
+- Definición de 18 reglas de negocio.
+- Identificación de 19 relaciones entre entidades.
+- Construcción del modelo entidad-relación preliminar en Mermaid.
+- Actualización de la bitácora de trabajo.
+- Organización documental y control de versiones mediante GitHub.
+
+El modelo desarrollado constituye una propuesta preliminar que será revisada y validada durante las siguientes etapas del proyecto integrador.
+
